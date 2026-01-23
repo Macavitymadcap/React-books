@@ -1,0 +1,7 @@
+dist
+node_modules
+.bun-cache
+bun.lock
+package-lock.json
+pnpm-lock.yaml
+*.min.js

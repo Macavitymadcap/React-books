@@ -44,18 +44,9 @@ export function Header({
                 Import JSON
               </div>
             </Button>
-            <input
-              type="file"
-              accept=".json"
-              onChange={onImport}
-              className="hidden"
-            />
+            <input type="file" accept=".json" onChange={onImport} className="hidden" />
           </label>
-          <Button
-            variant="success"
-            onClick={onExport}
-            disabled={bookCount === 0}
-          >
+          <Button variant="success" onClick={onExport} disabled={bookCount === 0}>
             <div className="flex items-center gap-2">
               <Download className="w-5 h-5" />
               Export JSON

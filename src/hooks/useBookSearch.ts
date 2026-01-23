@@ -29,7 +29,7 @@ export function useBookSearch() {
       const searchResults = await GoogleBooksService.search(query, searchType);
 
       setStatus('Processing results...');
-      
+
       if (searchResults.length > 0) {
         setResults(searchResults);
         setStatus('');

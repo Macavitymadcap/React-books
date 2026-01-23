@@ -67,9 +67,7 @@ export function EditBookForm({ book, isOpen, onClose, onSave }: EditBookFormProp
           label="Published Date"
           type="text"
           value={formData.publishedDate || ''}
-          onChange={(e) =>
-            setFormData({ ...formData, publishedDate: e.target.value })
-          }
+          onChange={(e) => setFormData({ ...formData, publishedDate: e.target.value })}
         />
 
         <Input
@@ -90,9 +88,7 @@ export function EditBookForm({ book, isOpen, onClose, onSave }: EditBookFormProp
           </label>
           <textarea
             value={formData.description || ''}
-            onChange={(e) =>
-              setFormData({ ...formData, description: e.target.value })
-            }
+            onChange={(e) => setFormData({ ...formData, description: e.target.value })}
             className="w-full border border-gray-300 rounded-lg px-4 py-2 h-24 focus:outline-none focus:ring-2 focus:ring-amber-500"
           />
         </div>

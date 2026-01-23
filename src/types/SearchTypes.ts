@@ -33,4 +33,3 @@ export interface SearchResult {
   pageCount: number | null;
   categories: string[] | null;
 }
-

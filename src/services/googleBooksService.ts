@@ -8,7 +8,7 @@ export class GoogleBooksService {
     const url = `${this.API_BASE}?q=${encodeURIComponent(searchQuery)}&maxResults=10`;
 
     const response = await fetch(url);
-    
+
     if (!response.ok) {
       throw new Error(`API returned ${response.status}`);
     }
@@ -48,9 +48,10 @@ export class GoogleBooksService {
     }
 
     return {
-      isbn: volumeInfo.industryIdentifiers?.find(
-        (id) => id.type === 'ISBN_13' || id.type === 'ISBN_10'
-      )?.identifier || null,
+      isbn:
+        volumeInfo.industryIdentifiers?.find(
+          (id) => id.type === 'ISBN_13' || id.type === 'ISBN_10'
+        )?.identifier || null,
       title: volumeInfo.title || 'Unknown Title',
       authors: volumeInfo.authors || ['Unknown Author'],
       publisher: volumeInfo.publisher || null,

@@ -54,8 +54,6 @@ function App() {
     pageCount: number | null;
     categories: string[] | null;
   }) => {
-    console.log('Adding book from search:', result);
-    
     // Create a complete Book object with all fields including thumbnail
     const newBook: Book = {
       id: crypto.randomUUID(),
@@ -72,7 +70,7 @@ function App() {
       location: '',
       addedDate: new Date().toISOString(),
     };
-    
+
     // Add directly to books array
     setBooks([...books, newBook]);
     setShowSearchForm(false);
@@ -130,9 +128,7 @@ function App() {
             icon={<Search className="w-24 h-24 text-amber-300" />}
             title="No books match your filter"
             description="Try adjusting your search terms"
-            action={
-              <Button onClick={() => setFilterQuery('')}>Clear Filter</Button>
-            }
+            action={<Button onClick={() => setFilterQuery('')}>Clear Filter</Button>}
           />
         ) : (
           <EmptyState
