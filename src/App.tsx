@@ -3,7 +3,6 @@ import type { Book } from '@/types';
 import { useBooks } from '@/hooks/useBooks';
 import { useFilterSort } from '@/hooks/useFilterSort';
 import { ExportService } from '@/services/exportService';
-import { BookService } from '@/services/bookService';
 import { Header } from '@/components/Header';
 import { FilterSort } from '@/components/FilterSort';
 import { BookGrid } from '@/components/BookGrid';
