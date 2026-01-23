@@ -42,9 +42,13 @@ export function SearchResults({ results, onAddBook }: SearchResultsProps) {
             <h3 className="font-bold text-lg text-dark-text-primary">{result.title}</h3>
             <p className="text-dark-text-secondary">{result.authors.join(', ')}</p>
             {result.publishedDate && (
-              <p className="text-sm text-dark-text-muted">Published: {result.publishedDate}</p>
+              <p className="text-sm text-dark-text-muted">
+                Published: {result.publishedDate}
+              </p>
             )}
-            {result.isbn && <p className="text-sm text-dark-text-muted">ISBN: {result.isbn}</p>}
+            {result.isbn && (
+              <p className="text-sm text-dark-text-muted">ISBN: {result.isbn}</p>
+            )}
             {result.description && (
               <p className="text-sm text-dark-text-secondary mt-2 line-clamp-2">
                 {stripHtml(result.description)}
