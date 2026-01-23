@@ -1,0 +1,12 @@
+[install]
+# Optimized install settings
+peer = true
+production = false
+
+[install.cache]
+# Cache dependencies for faster installs
+dir = ".bun-cache"
+
+[run]
+# Bun runtime settings
+bun = true
