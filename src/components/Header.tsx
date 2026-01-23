@@ -22,7 +22,9 @@ export function Header({
       <div className="flex items-center justify-between mb-4 flex-wrap gap-4">
         <div className="flex items-center gap-3">
           <Book className="w-10 h-10 text-blue-500" />
-          <h1 className="text-4xl font-bold text-dark-text-primary">My Book Collection</h1>
+          <h1 className="text-4xl font-bold text-dark-text-primary">
+            My Book Collection
+          </h1>
         </div>
         <div className="flex gap-2 flex-wrap">
           <Button variant="secondary" onClick={onSearchClick}>

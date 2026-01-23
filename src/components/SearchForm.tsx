@@ -53,7 +53,7 @@ export function SearchForm({ isOpen, onClose, onAddBook }: SearchFormProps) {
           <select
             value={searchType}
             onChange={(e) => setSearchType(e.target.value as SearchType)}
-            className="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="border border-dark-border rounded-lg px-3 py-2 bg-dark-card text-dark-text-primary focus:outline-none focus:ring-2 focus:ring-blue-500"
           >
             <option value="title">Title</option>
             <option value="author">Author</option>
@@ -90,13 +90,13 @@ export function SearchForm({ isOpen, onClose, onAddBook }: SearchFormProps) {
         </div>
 
         {status && (
-          <div className="bg-blue-100 border border-blue-300 text-blue-800 px-4 py-2 rounded-lg mb-3">
+          <div className="bg-blue-900/50 border border-blue-700 text-blue-300 px-4 py-2 rounded-lg mb-3">
             {status}
           </div>
         )}
 
         {error && (
-          <div className="bg-red-100 border border-red-300 text-red-800 px-4 py-2 rounded-lg mb-3">
+          <div className="bg-red-900/50 border border-red-700 text-red-300 px-4 py-2 rounded-lg mb-3">
             {error}
           </div>
         )}

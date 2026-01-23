@@ -19,7 +19,7 @@ export function BookCard({ book, onEdit, onDelete }: BookCardProps) {
 
   return (
     <Card>
-      <div className="w-full h-32 bg-gradient-to-br from-amber-200 to-orange-300 flex items-center justify-center overflow-hidden">
+      <div className="w-full h-32 bg-gradient-to-br from-slate-700 to-slate-800 flex items-center justify-center overflow-hidden">
         {book.coverImage ? (
           <img
             src={book.coverImage}
@@ -30,33 +30,35 @@ export function BookCard({ book, onEdit, onDelete }: BookCardProps) {
             }}
           />
         ) : (
-          <BookIcon className="w-12 h-12 text-amber-700 opacity-50" />
+          <BookIcon className="w-12 h-12 text-slate-500 opacity-50" />
         )}
       </div>
       <div className="p-4">
-        <h3 className="font-bold text-lg text-gray-900 mb-1 line-clamp-2">
+        <h3 className="font-bold text-lg text-dark-text-primary mb-1 line-clamp-2">
           {book.title}
         </h3>
-        <p className="text-gray-600 mb-2">{book.author}</p>
+        <p className="text-dark-text-secondary mb-2">{book.author}</p>
 
         {book.read && (
-          <span className="inline-flex items-center gap-1 bg-green-100 text-green-800 text-xs px-2 py-1 rounded mb-2">
+          <span className="inline-flex items-center gap-1 bg-green-900/50 text-green-400 text-xs px-2 py-1 rounded mb-2 border border-green-800">
             <Check className="w-3 h-3" />
             Read
           </span>
         )}
 
         {book.location && (
-          <p className="text-xs text-gray-600 mb-2 flex items-center gap-1">
+          <p className="text-xs text-dark-text-muted mb-2 flex items-center gap-1">
             <MapPin className="w-3 h-3" />
             {book.location}
           </p>
         )}
 
-        {book.isbn && <p className="text-xs text-gray-500 mb-2">ISBN: {book.isbn}</p>}
+        {book.isbn && (
+          <p className="text-xs text-dark-text-muted mb-2">ISBN: {book.isbn}</p>
+        )}
 
         {book.description && (
-          <p className="text-sm text-gray-700 line-clamp-3 mb-3">
+          <p className="text-sm text-dark-text-secondary line-clamp-3 mb-3">
             {stripHtml(book.description)}
           </p>
         )}

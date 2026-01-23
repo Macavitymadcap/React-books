@@ -124,7 +124,7 @@ export function EditBookForm({ book, isOpen, onClose, onSave }: EditBookFormProp
           <Button
             type="button"
             onClick={onClose}
-            className="flex-1 bg-gray-300 text-gray-700 hover:bg-gray-400"
+            className="flex-1 bg-slate-700 text-dark-text-primary hover:bg-slate-600"
           >
             Cancel
           </Button>
