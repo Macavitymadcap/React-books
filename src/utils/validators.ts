@@ -42,15 +42,15 @@ function validateIsbn13(isbn: string): boolean {
  */
 export function validateIsbn(isbn: string): boolean {
   const clean = isbn.replace(/[-\s]/g, '');
-  
+
   if (clean.length === 10) {
     return validateIsbn10(isbn);
   }
-  
+
   if (clean.length === 13) {
     return validateIsbn13(isbn);
   }
-  
+
   return false;
 }
 

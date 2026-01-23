@@ -86,9 +86,7 @@ export function ManualBookForm({ isOpen, onClose, onSave }: ManualBookFormProps)
           label="Published Date"
           type="text"
           value={formData.publishedDate}
-          onChange={(e) =>
-            setFormData({ ...formData, publishedDate: e.target.value })
-          }
+          onChange={(e) => setFormData({ ...formData, publishedDate: e.target.value })}
           placeholder="e.g., 2024 or 2024-01-15"
         />
 
@@ -110,9 +108,7 @@ export function ManualBookForm({ isOpen, onClose, onSave }: ManualBookFormProps)
           </label>
           <textarea
             value={formData.description}
-            onChange={(e) =>
-              setFormData({ ...formData, description: e.target.value })
-            }
+            onChange={(e) => setFormData({ ...formData, description: e.target.value })}
             className="w-full border border-gray-300 rounded-lg px-4 py-2 h-24 focus:outline-none focus:ring-2 focus:ring-amber-500"
           />
         </div>

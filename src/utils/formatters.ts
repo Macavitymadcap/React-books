@@ -37,17 +37,17 @@ export function truncate(text: string, maxLength: number): string {
 export function formatIsbn(isbn: string): string {
   // Remove any existing hyphens
   const clean = isbn.replace(/[-\s]/g, '');
-  
+
   // Format ISBN-13
   if (clean.length === 13) {
     return `${clean.substring(0, 3)}-${clean.substring(3, 4)}-${clean.substring(4, 9)}-${clean.substring(9, 12)}-${clean.substring(12)}`;
   }
-  
+
   // Format ISBN-10
   if (clean.length === 10) {
     return `${clean.substring(0, 1)}-${clean.substring(1, 6)}-${clean.substring(6, 9)}-${clean.substring(9)}`;
   }
-  
+
   return isbn;
 }
 

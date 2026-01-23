@@ -1,8 +1,9 @@
-import type { ReactNode, ButtonHTMLAttributes } from 'react';
+import type { ReactNode, ButtonHTMLAttributes, ElementType } from 'react';
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: 'primary' | 'secondary' | 'danger' | 'success' | 'purple';
   children: ReactNode;
+  as?: ElementType;
 }
 
 const variantClasses = {
@@ -18,6 +19,7 @@ export function Button({
   children,
   className = '',
   disabled,
+  as: Component = 'button',
   ...props
 }: ButtonProps) {
   const baseClasses =
@@ -25,12 +27,12 @@ export function Button({
   const variantClass = variantClasses[variant];
 
   return (
-    <button
+    <Component
       className={`${baseClasses} ${variantClass} ${className}`}
       disabled={disabled}
       {...props}
     >
       {children}
-    </button>
+    </Component>
   );
 }

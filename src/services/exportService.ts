@@ -10,11 +10,11 @@ export class ExportService {
     const url = URL.createObjectURL(dataBlob);
     const link = document.createElement('a');
     const date = new Date().toISOString().split('T')[0];
-    
+
     link.href = url;
     link.download = `book-collection-${date}.json`;
     link.click();
-    
+
     URL.revokeObjectURL(url);
   }
 
@@ -40,7 +40,7 @@ export class ExportService {
 
           // Validate basic structure of imported books
           const validBooks = importedBooks.filter(
-            (book: any) =>
+            (book: { id: number | string; title: string; author: string }) =>
               book.id &&
               book.title &&
               book.author &&
