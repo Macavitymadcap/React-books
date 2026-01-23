@@ -27,7 +27,7 @@ export function FilterSort({
       <select
         value={sortBy}
         onChange={(e) => onSortChange(e.target.value as SortOption)}
-        className="border border-amber-300 rounded-lg px-4 py-2 bg-white focus:outline-none focus:ring-2 focus:ring-amber-500"
+        className="border border-dark-border rounded-lg px-4 py-2 bg-dark-card text-dark-text-primary focus:outline-none focus:ring-2 focus:ring-blue-500"
       >
         <option value="dateAdded">Sort by: Date Added (Newest)</option>
         <option value="title">Sort by: Title (A-Z)</option>

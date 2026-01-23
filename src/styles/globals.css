@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Dark mode base - Apply dark class to html in index.html instead */
+@layer base {
+  body {
+    @apply bg-dark-bg text-dark-text-primary;
+  }
+}
+
 /* Custom utility classes */
 .line-clamp-2 {
   display: -webkit-box;
@@ -24,23 +31,23 @@
 
 /* Focus styles for accessibility */
 :focus-visible {
-  @apply outline-none ring-2 ring-amber-500 ring-offset-2;
+  @apply outline-none ring-2 ring-blue-500 ring-offset-2 ring-offset-dark-bg;
 }
 
-/* Scrollbar styles */
+/* Scrollbar styles - Dark theme */
 ::-webkit-scrollbar {
   width: 10px;
   height: 10px;
 }
 
 ::-webkit-scrollbar-track {
-  @apply bg-amber-100;
+  @apply bg-dark-bg;
 }
 
 ::-webkit-scrollbar-thumb {
-  @apply bg-amber-400 rounded-full;
+  @apply bg-slate-600 rounded-full;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  @apply bg-amber-500;
+  @apply bg-slate-500;
 }

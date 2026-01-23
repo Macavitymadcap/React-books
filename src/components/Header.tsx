@@ -21,8 +21,10 @@ export function Header({
     <header className="mb-8">
       <div className="flex items-center justify-between mb-4 flex-wrap gap-4">
         <div className="flex items-center gap-3">
-          <Book className="w-10 h-10 text-amber-700" />
-          <h1 className="text-4xl font-bold text-amber-900">My Book Collection</h1>
+          <Book className="w-10 h-10 text-blue-500" />
+          <h1 className="text-4xl font-bold text-dark-text-primary">
+            My Book Collection
+          </h1>
         </div>
         <div className="flex gap-2 flex-wrap">
           <Button variant="secondary" onClick={onSearchClick}>
@@ -37,14 +39,12 @@ export function Header({
               Add Manually
             </div>
           </Button>
-          <label>
-            <Button variant="purple" as="span">
-              <div className="flex items-center gap-2">
-                <Upload className="w-5 h-5" />
-                Import JSON
-              </div>
-            </Button>
+          <label className="inline-block cursor-pointer">
             <input type="file" accept=".json" onChange={onImport} className="hidden" />
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-lg transition bg-purple-600 hover:bg-purple-700 text-white">
+              <Upload className="w-5 h-5" />
+              Import JSON
+            </span>
           </label>
           <Button variant="success" onClick={onExport} disabled={bookCount === 0}>
             <div className="flex items-center gap-2">
@@ -54,7 +54,7 @@ export function Header({
           </Button>
         </div>
       </div>
-      <p className="text-amber-700">
+      <p className="text-dark-text-secondary">
         {bookCount} {pluralize(bookCount, 'book')} in collection
       </p>
     </header>
